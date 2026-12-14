@@ -1,11 +1,11 @@
 // @description Export Discord forum threads as AI-readable Markdown into your brain system via a local receiver
-// @version 0.1.0
+// @version 0.1.1
 // @author Ry0x7
-// @permissions discord,http
+// @permissions discord http
 
 "use strict";
 
-const PLUGIN_VERSION = "forum-brain 0.1.0";
+const PLUGIN_VERSION = "forum-brain 0.1.1";
 const LAST_KEY = "lastExport:";
 const FORUM_TYPES = [15, 16]; // GUILD_FORUM, GUILD_MEDIA
 const THREAD_TYPES = [11, 12]; // public thread, private thread
@@ -751,4 +751,4 @@ phoenix.onUnload(() => {
   RUNNING = false;
 });
 
-phoenix.log("forum-brain " + "0.1.0" + " loaded");
+phoenix.log("forum-brain " + "0.1.1" + " loaded");
